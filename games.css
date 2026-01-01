@@ -1,0 +1,40 @@
+.container {
+    margin-left: 250px;
+    width: 144px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 70px;
+}
+.card {
+    width: 300px;
+    height: 450px;
+    box-shadow: 0 4px 8px black;
+    border-radius: 8px;
+    text-align: center;
+}
+.card img {
+    width: 280px;
+    height: 280px;
+}
+.card button {
+    width: 280px;
+    height: 40px;
+    background-color: yellowgreen;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    font-size: 24px;
+}
+.text {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.text p {
+    color: green;
+    font-weight: 1000;
+}
+.card button:hover {
+    background-color: rgb(195, 255, 0);
+    cursor: pointer;
+}

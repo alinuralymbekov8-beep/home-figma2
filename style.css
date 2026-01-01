@@ -1,0 +1,247 @@
+body {
+    background-color: rgb(231, 231, 231);
+}
+
+
+.wrapper {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1480px;
+    border: 6px black;
+    transform: translateX(0);
+}
+header {
+    position: sticky;
+    width: 100%;
+    height: auto;
+    width: 1480px;
+    color: black;
+    text-align: center;
+}
+.header {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+.header ul  {
+    display: flex;
+    list-style: none;
+    color: white;
+}
+.header li {
+    margin: 0 20px;
+}
+.icon img {
+    width: 100px;
+    height: 50px;
+    object-fit: cover;
+    margin-left: 50px;
+}
+.banner-text {
+    display: flex;
+    justify-content: center;
+}
+.banner-text h1 {
+    color: brown;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-left: 100px;
+    transition: transform 0.2s;
+}
+.card:active {
+    transform: scale(0.100); /* басканда кичирейт */
+}
+.card:hover {
+    transform: scale(1.05); /* мышь үстүндө кичине чоңойт */
+}
+.card {
+    width: 300px;
+    height: 450px;
+    box-shadow: 8px 8px 8px black;
+    border-radius: 8px;
+    text-align: center;
+}
+.card img {
+    width: 230px;
+    height: 250px;
+    object-fit: cover;
+    margin-top: 15px;
+}
+.card button {
+    width: 200px;
+    height: 60px;
+    background-color: yellowgreen;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    font-size: 24px;
+    margin-top: 10px;
+    transition: transform 0.2s;
+}
+.card button:active {
+    transform: scale(0.100); /* басканда кичирейт */
+}
+
+.text {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 10px;
+}
+.card button:hover {
+    background-color: rgb(195, 255, 0);
+    cursor: pointer;
+    transform: scale(1.05); /* мышь үстүндө кичине чоңойт */
+}
+
+.Akylbek-text  {
+    text-align: center;
+    margin-top: 20px;
+}
+.salman img {
+    position: absolute;
+    width: 350px;
+    height: 300px;
+    margin-left: 190px;
+}
+.salman-text {
+    position: relative;
+    margin-left: 630px;
+    margin-top: 70px;
+}
+
+.ynty-text {
+    text-align: center;
+    margin-top: 90px;
+}
+
+.carts {
+    display: grid;
+    grid-template-columns: repeat(3, 2fr);
+    gap: 50px;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.carts h1 {
+    margin-left: 700px;
+}
+.cart {
+    width: 300px;
+    height: 450px;
+    box-shadow: 0 4px 8px black;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+.cart img {
+    width: 280px;
+    height: 280px;
+}
+.cart button {
+    width: 280px;
+    height: 40px;
+    background-color: yellowgreen;
+    color: white;
+    border-radius: 4px;
+    border: none;
+    font-size: 24px;
+}
+.cart:active {
+    transform: scale(0.100); /* басканда кичирейт */
+}
+.cart:hover {
+    transform: scale(1.05); /* мышь үстүндө кичине чоңойт */
+}
+.text {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.text p {
+    color: green;
+    font-weight: 1000;
+}
+.card button:hover {
+    background-color: rgb(195, 255, 0);
+    cursor: pointer;
+}
+
+.kadyrbek-text button{
+    position: fixed;
+    margin-top: 400px;
+    width: 200px;
+    height: 64px;
+    border-radius: 27px;
+    background-color: blueviolet;
+    box-shadow: 8px 8px 12px black;
+    z-index: 99999;
+}
+.kadyrbek-text button:hover {
+    background-color: rgb(26, 228, 161);
+}
+
+.ronaldo h1 {
+    text-align: center;
+    color: rgb(255, 225, 0);
+}
+.messi img {
+    position: absolute;
+    width: 270px;
+    height: 230px;
+    margin-left: 370px;
+}
+.messi-text {
+    position: relative;
+    margin-left: 700px;
+    margin-top: 70px;
+}
+.kadyrbek {
+    margin-left: 100px;
+}
+.kadyrbek img {
+    position: absolute;
+    width: 1200px;
+    height: 600px;
+    margin-top: 20px;
+}
+.kadyrbek-text button{
+    position: relative;
+    margin-top: 400px;
+    margin-left: 900px;
+    width: 200px;
+    height: 64px;
+    border-radius: 27px;
+    background-color: blueviolet;
+    box-shadow: 8px 8px 12px black;
+    transition: transform 0.2s;
+}
+.kadyrbek-text button:active {
+    transform: scale(0.100); /* басканда кичирейт */
+}
+.kadyrbek-text button:hover {
+    background-color: rgb(0, 255, 0);
+    transform: scale(1.05); /* мышь үстүндө кичине чоңойт */
+}
+
+.footer {
+    width: 1120px;
+    background: #1b1b1b;
+    color: white;
+    padding: 40px;
+    margin: 0 auto;
+    margin-top: 160px;
+    margin-right: 200px;
+    margin-left: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.znachok {
+
+}
+.znacok1 {
+    margin: 0 auto;
+}
